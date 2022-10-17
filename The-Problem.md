@@ -4,7 +4,7 @@ The Fluent Pet talking buttons (and before that, cheap no-name talking buttons p
 
 1. _Cost_. While this isn't the biggest drawback for everyone, most people cannot afford (at the time of writing this) $230 to give their pets a paltry 32 buttons.
 2. _Space_. The buttons and associated button mats take up a huge amount of space. I live in an apartment, and 32 buttons take up more space than I physically have available.
-3. _Limited Scalability_. My Siamese has a great desire to express herself, but even if she had 300 words buttons to express herself with, the distance needed to walk in order to reach all the buttons would be too excessive for her to bother.
+3. _Scalability_. My Siamese has a great desire to express herself, but even if she had 300 words buttons to express herself with, the distance needed to walk in order to reach all the buttons would be too excessive for her to bother.
 4. _Battery Life_. Since the buttons are not rechargeable, you must replace the 3xLP40 button cell batteries every time the button runs out of power. For my cat's favorite buttons, that can happen once every month or two.
 5. _Volume_. The buttons have speakers on the bottom. My cats prefer to lay or sit on the buttons to set them off rather than hit them with their paws. This can muffle the sound to the extent that it cannot be heard within the room it's located in.
 6. _Reliability_. The buttons can sometimes be pressed without the button being triggered. The buttons can also be pressed in a way that causes the button to trigger endlessly for as long as it's held down.
