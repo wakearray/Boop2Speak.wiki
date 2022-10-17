@@ -1,0 +1,1 @@
+This is a wiki related to the overarching Boop2Speak project, all its sub-projects, and a resource for it's varying development.
